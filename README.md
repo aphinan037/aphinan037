@@ -53,7 +53,7 @@
 * **Speed Up Data Analysis and Presentation Building** — *Sep 15, 2025* ([Verify](https://coursera.org/verify/ANTDPWLYLZ))[cite: 4]
 
 <p align="left">
-  <img src="certificates/google-ai-essentials.png" alt="Google AI Essentials" width="240" />
+  <img src="certificates/CERTIFICATE_LANDING_PAGE~2FQX2EA3E0A0.jpeg" alt="Google AI Essentials" width="240" />
   <img src="certificates/google-maximize-productivity.png" alt="Maximize Productivity With AI Tools" width="240" />
   <img src="certificates/google-writing-prompts.png" alt="Start Writing Prompts like a Pro" width="240" />
   <img src="certificates/google-design-prompts.png" alt="Design Prompts for Everyday Work Tasks" width="240" />
