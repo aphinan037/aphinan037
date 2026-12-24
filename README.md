@@ -55,7 +55,7 @@
 * **Speed Up Data Analysis and Presentation Building** — *Sep 15, 2025* ([Verify](https://coursera.org/verify/ANTDPWLYLZ))[cite: 4]
 
 <p align="left">
-  [<img src="วางลิงก์รูป_Google_AI_Essentials" alt="Google AI Essentials" width="240" />](https://drive.google.com/open?id=18Vce66W_bKw9O0yc-Jd2ixo-0yUAR0Gl&usp=drive_copy)
+  [<img src="https://drive.google.com/open?id=18Vce66W_bKw9O0yc-Jd2ixo-0yUAR0Gl&usp=drive_copy" width="240" />]
   [<img src="วางลิงก์รูป_Introduction_to_AI" alt="Introduction to AI" width="240" />](https://drive.google.com/open?id=18amUI0-HWwbEItNChiS4W-3ViQaUYNYZ&usp=drive_copy)
   [<img src="วางลิงก์รูป_Discover_the_Art_of_Prompting" alt="Discover the Art of Prompting" width="240" />](https://drive.google.com/open?id=18amUI0-HWwbEItNChiS4W-3ViQaUYNYZ&usp=drive_copy)
   [<img src="วางลิงก์รูป_Maximize_Productivity" alt="Maximize Productivity With AI Tools" width="240" />](https://drive.google.com/open?id=18slsYZOU9eehK922GGg8WPdP_y6B9pPu&usp=drive_copy)
