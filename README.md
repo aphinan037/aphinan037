@@ -56,7 +56,7 @@
 
 <p align="left">
   [<img src="https://drive.google.com/open?id=18Vce66W_bKw9O0yc-Jd2ixo-0yUAR0Gl&usp=drive_copy" width="240" />]
-  [<img src="วางลิงก์รูป_Introduction_to_AI" alt="Introduction to AI" width="240" />](https://drive.google.com/open?id=18amUI0-HWwbEItNChiS4W-3ViQaUYNYZ&usp=drive_copy)
+  [<img src="https://drive.google.com/open?id=18amUI0-HWwbEItNChiS4W-3ViQaUYNYZ&usp=drive_copy" alt="Introduction to AI" width="240" />]()
   [<img src="วางลิงก์รูป_Discover_the_Art_of_Prompting" alt="Discover the Art of Prompting" width="240" />](https://drive.google.com/open?id=18amUI0-HWwbEItNChiS4W-3ViQaUYNYZ&usp=drive_copy)
   [<img src="วางลิงก์รูป_Maximize_Productivity" alt="Maximize Productivity With AI Tools" width="240" />](https://drive.google.com/open?id=18slsYZOU9eehK922GGg8WPdP_y6B9pPu&usp=drive_copy)
  [ <img src="วางลิงก์รูป_Start_Writing_Prompts" alt="Start Writing Prompts like a Pro" width="240" />](https://drive.google.com/open?id=18dWcf9DDz3yhW6vAgUCFLmTU2OnUnv_n&usp=drive_copy)
