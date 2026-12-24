@@ -28,7 +28,7 @@
 - **Web & Frontend Development:** การออกแบบ UX/UI และการพัฒนาเว็บไซต์ด้วย HTML5, CSS3 และ JavaScript
 - **Database Management:** การจัดการฐานข้อมูลเบื้องต้นด้วย MySQL
 - **Network Cabling:** มาตรฐานการติดตั้งและเดินสายสัญญาณเครือข่าย (LINK Certified Network Cabling)
-- **AI & Prompt Engineering:** การประยุกต์ใช้เครื่องมือ AI เพื่อเพิ่มประสิทธิภาพการทำงาน, การเขียน Prompt และสร้างสื่อด้วย AI
+- **AI & Prompt Engineering:** การประยุกต์ใช้เครื่องมือ AI, การเขียน Prompt, การสร้างสื่อด้วย AI และการคิดเชิงออกแบบ (Idea Canvas)
 - **Graphic & Logo Design:** การออกแบบกราฟิก โลโก้ และอัตลักษณ์แบรนด์
 
 ---
@@ -45,40 +45,34 @@
 
 ### 🏆 Certificates
 
-#### 🤖 Google AI Essentials (Coursera)
-* **Google AI Essentials (Specialization - 5 Courses)** — *Sep 18, 2025* ([Verify](https://coursera.org/verify/specialization/3GGQAHWLKO7X))[cite: 7]
-* **Maximize Productivity With AI Tools** — *Sep 15, 2025*[cite: 8]
-* **Start Writing Prompts like a Pro** — *Sep 15, 2025* ([Verify](https://coursera.org/verify/A6G1MQ7PZZZU))[cite: 5]
-* **Design Prompts for Everyday Work Tasks** — *Sep 15, 2025* ([Verify](https://coursera.org/verify/71YGWS5Q7SH))[cite: 6]
-* **Speed Up Data Analysis and Presentation Building** — *Sep 15, 2025* ([Verify](https://coursera.org/verify/ANTDPWLYLZ))[cite: 4]
-
+#### 🤖 Google AI Essentials (Coursera) & Certificates
 <p align="left">
-  <img src="certificates/CERTIFICATE_LANDING_PAGE~2FQX2EA3E0A0.jpeg" alt="Google AI Essentials" width="240" />
-  <img src="certificates/google-maximize-productivity.png" alt="Maximize Productivity With AI Tools" width="240" />
-  <img src="certificates/google-writing-prompts.png" alt="Start Writing Prompts like a Pro" width="240" />
-  <img src="certificates/google-design-prompts.png" alt="Design Prompts for Everyday Work Tasks" width="240" />
-  <img src="certificates/google-data-analysis.png" alt="Speed Up Data Analysis and Presentation Building" width="240" />
+  <img src="https://drive.google.com/uc?export=view&id=19-oYydL02rOo59UkSOVihLhoKBlQvxss" alt="Certificate 1" width="240" />
+  <img src="https://drive.google.com/uc?export=view&id=18u9GN37YzA1WfU12g-6aETVD4ucDgTfr" alt="Certificate 2" width="240" />
+  <img src="https://drive.google.com/uc?export=view&id=18e5Oul9ubWf65DhF3V0Pokm6tWRtW3BQ" alt="Certificate 3" width="240" />
+  <img src="https://drive.google.com/uc?export=view&id=18amUI0-HWwbEItNChiS4W-3ViQaUYNYZ" alt="Certificate 4" width="240" />
+  <img src="https://drive.google.com/uc?export=view&id=18mKdbMOIvAgNJEU2Eq6u40bn38NSVNvn" alt="Certificate 5" width="240" />
+  <img src="https://drive.google.com/uc?export=view&id=18slsYZOU9eehK922GGg8WPdP_y6B9pPu" alt="Certificate 6" width="240" />
+  <img src="https://drive.google.com/uc?export=view&id=18dWcf9DDz3yhW6vAgUCFLmTU2OnUnv_n" alt="Certificate 7" width="240" />
+  <img src="https://drive.google.com/uc?export=view&id=18cFx1_EwOkd6yaEvJLH748Rqhq-Q2kWB" alt="Certificate 8" width="240" />
+  <img src="https://drive.google.com/uc?export=view&id=18vaVzoj4XTJ4-c2_ziE2Ae8sbRHDrl0B" alt="Certificate 9" width="240" />
 </p>
+
+* **Google AI Essentials (Specialization - 5 Courses)** — *Sep 18, 2025* ([Verify](https://coursera.org/verify/specialization/3GGQAHWLKO7X))
+* **Introduction to AI** — *Sep 15, 2025* ([Verify](https://coursera.org/verify/FQC224TT3KZM))
+* **Discover the Art of Prompting** — *Sep 15, 2025*
+* **Maximize Productivity With AI Tools** — *Sep 15, 2025*
+* **Start Writing Prompts like a Pro** — *Sep 15, 2025* ([Verify](https://coursera.org/verify/A6G1MQ7PZZZU))
+* **Design Prompts for Everyday Work Tasks** — *Sep 15, 2025* ([Verify](https://coursera.org/verify/71YGWS5Q7SH))
+* **Speed Up Data Analysis and Presentation Building** — *Sep 15, 2025* ([Verify](https://coursera.org/verify/ANTDPWLYLZ))
+* **LINK® Certified NETWORK CABLING for Engineering (LCCE)** — LINK ASIA LIMITED (*Issued: Nov 13, 2025 | Valid until: Nov 13, 2028*)
+* **สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร** — มูลนิธิเพื่อการพัฒนาดิจิทัล, ATSI, Triangle Soft & Microsoft (*25 ก.ค. 2569*)
 
 #### ⚡ IoT, Coding & Engineering (depa - Coding Thailand 2026)
-* **Microcontroller** — สำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa)[cite: 1]
-* **Engineering Fundamentals 1 (Electronics)** — สำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa)[cite: 2]
-* **Programming with C/C++** — สำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa)[cite: 3]
-
-<p align="left">
-  <img src="certificates/1778769460637-2.pdf" alt="Microcontroller" width="240" />
-  <img src="certificates/depa-electronics.png" alt="Engineering Fundamentals 1 (Electronics)" width="240" />
-  <img src="certificates/depa-cpp.png" alt="Programming with C/C++" width="240" />
-</p>
-
-#### 🌐 Network & AI Media
-* **LINK® Certified NETWORK CABLING for Engineering (LCCE)** — LINK ASIA LIMITED (*Issued: Nov 13, 2025 | Valid until: Nov 13, 2028*)[cite: 10]
-* **สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร** — มูลนิธิเพื่อการพัฒนาดิจิทัล, ATSI, Triangle Soft & Microsoft (*25 ก.ค. 2569*)[cite: 9]
-
-<p align="left">
-  <img src="certificates/link-lcce.jpg" alt="LINK Certified Network Cabling" width="320" />
-  <img src="certificates/microsoft-ai-media.jpg" alt="สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร" width="240" />
-</p>
+* **Microcontroller** — สำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa)
+* **Engineering Fundamentals 1 (Electronics)** — สำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa)
+* **Programming with C/C++** — สำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa)
+* **Idea Canvas** — สำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa)
 
 ---
 
