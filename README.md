@@ -1,15 +1,3 @@
-<img width="1414" height="2000" alt="image" src="https://github.com/user-attachments/assets/eb1a4de9-ca5b-4a6c-8f37-63b691987cef" />
-<img width="3240" height="2298" alt="image" src="https://github.com/user-attachments/assets/60f6287f-8cd2-4e83-a778-8c619c75a841" />
-<img width="1772" height="928" alt="image" src="https://github.com/user-attachments/assets/62baf17d-1013-48ee-9088-d0be7a44123e" />
-<img width="1772" height="928" alt="image" src="https://github.com/user-attachments/assets/607fe371-49a7-4113-ad62-2ba07d76b382" />
-<img width="1772" height="928" alt="image" src="https://github.com/user-attachments/assets/482ec42c-1183-4335-8078-9a3478b51f7b" />
-<img width="1772" height="928" alt="image" src="https://github.com/user-attachments/assets/dc193062-7b57-4730-b4a2-6ccb4439225f" />
-https://drive.google.com/open?id=18Vce66W_bKw9O0yc-Jd2ixo-0yUAR0Gl&usp=drive_copy
-
-
-
-
-
 # Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30px"> I'm Aphinan Kesri
 
 <p align="left">
@@ -67,13 +55,13 @@ https://drive.google.com/open?id=18Vce66W_bKw9O0yc-Jd2ixo-0yUAR0Gl&usp=drive_cop
 * **Speed Up Data Analysis and Presentation Building** — *Sep 15, 2025* ([Verify](https://coursera.org/verify/ANTDPWLYLZ))[cite: 4]
 
 <p align="left">
-  <img src="วางลิงก์รูป_Google_AI_Essentials" alt="Google AI Essentials" width="240" />
-  <img src="วางลิงก์รูป_Introduction_to_AI" alt="Introduction to AI" width="240" />
-  <img src="วางลิงก์รูป_Discover_the_Art_of_Prompting" alt="Discover the Art of Prompting" width="240" />
-  <img src="วางลิงก์รูป_Maximize_Productivity" alt="Maximize Productivity With AI Tools" width="240" />
-  <img src="วางลิงก์รูป_Start_Writing_Prompts" alt="Start Writing Prompts like a Pro" width="240" />
-  <img src="วางลิงก์รูป_Design_Prompts" alt="Design Prompts for Everyday Work Tasks" width="240" />
-  <img src="วางลิงก์รูป_Speed_Up_Data_Analysis" alt="Speed Up Data Analysis and Presentation Building" width="240" />
+  [<img src="วางลิงก์รูป_Google_AI_Essentials" alt="Google AI Essentials" width="240" />](https://drive.google.com/open?id=18Vce66W_bKw9O0yc-Jd2ixo-0yUAR0Gl&usp=drive_copy)
+  [<img src="วางลิงก์รูป_Introduction_to_AI" alt="Introduction to AI" width="240" />](https://drive.google.com/open?id=18amUI0-HWwbEItNChiS4W-3ViQaUYNYZ&usp=drive_copy)
+  [<img src="วางลิงก์รูป_Discover_the_Art_of_Prompting" alt="Discover the Art of Prompting" width="240" />](https://drive.google.com/open?id=18amUI0-HWwbEItNChiS4W-3ViQaUYNYZ&usp=drive_copy)
+  [<img src="วางลิงก์รูป_Maximize_Productivity" alt="Maximize Productivity With AI Tools" width="240" />](https://drive.google.com/open?id=18slsYZOU9eehK922GGg8WPdP_y6B9pPu&usp=drive_copy)
+ [ <img src="วางลิงก์รูป_Start_Writing_Prompts" alt="Start Writing Prompts like a Pro" width="240" />](https://drive.google.com/open?id=18dWcf9DDz3yhW6vAgUCFLmTU2OnUnv_n&usp=drive_copy)
+  [<img src="วางลิงก์รูป_Design_Prompts" alt="Design Prompts for Everyday Work Tasks" width="240" />](https://drive.google.com/open?id=18cFx1_EwOkd6yaEvJLH748Rqhq-Q2kWB&usp=drive_copy)
+  [<img src="วางลิงก์รูป_Speed_Up_Data_Analysis" alt="Speed Up Data Analysis and Presentation Building" width="240" />](https://drive.google.com/open?id=18vaVzoj4XTJ4-c2_ziE2Ae8sbRHDrl0B&usp=drive_copy)
 </p>
 
 #### ⚡ IoT, Coding & Engineering (depa - Coding Thailand 2026)
@@ -94,7 +82,7 @@ https://drive.google.com/open?id=18Vce66W_bKw9O0yc-Jd2ixo-0yUAR0Gl&usp=drive_cop
 * **สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร** — มูลนิธิเพื่อการพัฒนาดิจิทัล, ATSI, Triangle Soft & Microsoft (*25 ก.ค. 2569*)[cite: 9]
 
 <p align="left">
-  <img src="วางลิงก์รูป_LINK_LCCE" alt="LINK Certified Network Cabling" width="320" />
+  <img src="(https://drive.google.com/open?id=18xNkbKGxbNBd19ZFsUixFcY42QSeNF_6&usp=drive_copy)" width="320" />
   <img src="วางลิงก์รูป_Microsoft_AI_Media" alt="สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร" width="240" />
 </p>
 
