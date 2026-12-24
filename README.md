@@ -1,3 +1,15 @@
+<img width="1414" height="2000" alt="image" src="https://github.com/user-attachments/assets/eb1a4de9-ca5b-4a6c-8f37-63b691987cef" />
+<img width="3240" height="2298" alt="image" src="https://github.com/user-attachments/assets/60f6287f-8cd2-4e83-a778-8c619c75a841" />
+<img width="1772" height="928" alt="image" src="https://github.com/user-attachments/assets/62baf17d-1013-48ee-9088-d0be7a44123e" />
+<img width="1772" height="928" alt="image" src="https://github.com/user-attachments/assets/607fe371-49a7-4113-ad62-2ba07d76b382" />
+<img width="1772" height="928" alt="image" src="https://github.com/user-attachments/assets/482ec42c-1183-4335-8078-9a3478b51f7b" />
+<img width="1772" height="928" alt="image" src="https://github.com/user-attachments/assets/dc193062-7b57-4730-b4a2-6ccb4439225f" />
+https://drive.google.com/open?id=18Vce66W_bKw9O0yc-Jd2ixo-0yUAR0Gl&usp=drive_copy
+
+
+
+
+
 # Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30px"> I'm Aphinan Kesri
 
 <p align="left">
