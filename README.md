@@ -24,11 +24,11 @@
 ---
 
 ### 📚 What I've Learned
-- **IoT & Hardware:** การออกแบบและพัฒนาระบบ IoT เบื้องต้น, Microcontroller, Engineering Fundamentals (Electronics) และ Programming with C/C++[cite: 1, 2, 3]
+- **IoT & Hardware:** การออกแบบและพัฒนาระบบ IoT เบื้องต้น, Microcontroller, Engineering Fundamentals (Electronics) และ Programming with C/C++
 - **Web & Frontend Development:** การออกแบบ UX/UI และการพัฒนาเว็บไซต์ด้วย HTML5, CSS3 และ JavaScript
 - **Database Management:** การจัดการฐานข้อมูลเบื้องต้นด้วย MySQL
-- **Network Cabling:** มาตรฐานการติดตั้งและเดินสายสัญญาณเครือข่าย (LINK Certified Network Cabling)[cite: 10]
-- **AI & Prompt Engineering:** การประยุกต์ใช้เครื่องมือ AI, การเขียน Prompt, การสร้างสื่อด้วย AI และการคิดเชิงออกแบบ (Idea Canvas)[cite: 7, 9, 13]
+- **Network Cabling:** มาตรฐานการติดตั้งและเดินสายสัญญาณเครือข่าย (LINK Certified Network Cabling)
+- **AI & Prompt Engineering:** การประยุกต์ใช้เครื่องมือ AI เพื่อเพิ่มประสิทธิภาพการทำงาน, การเขียน Prompt และสร้างสื่อด้วย AI
 - **Graphic & Logo Design:** การออกแบบกราฟิก โลโก้ และอัตลักษณ์แบรนด์
 
 ---
@@ -47,34 +47,28 @@
 
 #### 🤖 Google AI Essentials (Coursera)
 * **Google AI Essentials (Specialization - 5 Courses)** — *Sep 18, 2025* ([Verify](https://coursera.org/verify/specialization/3GGQAHWLKO7X))[cite: 7]
-* **Introduction to AI** — *Sep 15, 2025* ([Verify](https://coursera.org/verify/FQC224TT3KZM))[cite: 12]
-* **Discover the Art of Prompting** — *Sep 15, 2025*[cite: 11]
 * **Maximize Productivity With AI Tools** — *Sep 15, 2025*[cite: 8]
 * **Start Writing Prompts like a Pro** — *Sep 15, 2025* ([Verify](https://coursera.org/verify/A6G1MQ7PZZZU))[cite: 5]
 * **Design Prompts for Everyday Work Tasks** — *Sep 15, 2025* ([Verify](https://coursera.org/verify/71YGWS5Q7SH))[cite: 6]
 * **Speed Up Data Analysis and Presentation Building** — *Sep 15, 2025* ([Verify](https://coursera.org/verify/ANTDPWLYLZ))[cite: 4]
 
 <p align="left">
-  [<img src="https://drive.google.com/open?id=18Vce66W_bKw9O0yc-Jd2ixo-0yUAR0Gl&usp=drive_copy" width="240" />]
-  [<img src="https://drive.google.com/open?id=18amUI0-HWwbEItNChiS4W-3ViQaUYNYZ&usp=drive_copy" alt="Introduction to AI" width="240" />]()
-  [<img src="วางลิงก์รูป_Discover_the_Art_of_Prompting" alt="Discover the Art of Prompting" width="240" />](https://drive.google.com/open?id=18amUI0-HWwbEItNChiS4W-3ViQaUYNYZ&usp=drive_copy)
-  [<img src="วางลิงก์รูป_Maximize_Productivity" alt="Maximize Productivity With AI Tools" width="240" />](https://drive.google.com/open?id=18slsYZOU9eehK922GGg8WPdP_y6B9pPu&usp=drive_copy)
- [ <img src="วางลิงก์รูป_Start_Writing_Prompts" alt="Start Writing Prompts like a Pro" width="240" />](https://drive.google.com/open?id=18dWcf9DDz3yhW6vAgUCFLmTU2OnUnv_n&usp=drive_copy)
-  [<img src="วางลิงก์รูป_Design_Prompts" alt="Design Prompts for Everyday Work Tasks" width="240" />](https://drive.google.com/open?id=18cFx1_EwOkd6yaEvJLH748Rqhq-Q2kWB&usp=drive_copy)
-  [<img src="วางลิงก์รูป_Speed_Up_Data_Analysis" alt="Speed Up Data Analysis and Presentation Building" width="240" />](https://drive.google.com/open?id=18vaVzoj4XTJ4-c2_ziE2Ae8sbRHDrl0B&usp=drive_copy)
+  <img src="certificates/google-ai-essentials.png" alt="Google AI Essentials" width="240" />
+  <img src="certificates/google-maximize-productivity.png" alt="Maximize Productivity With AI Tools" width="240" />
+  <img src="certificates/google-writing-prompts.png" alt="Start Writing Prompts like a Pro" width="240" />
+  <img src="certificates/google-design-prompts.png" alt="Design Prompts for Everyday Work Tasks" width="240" />
+  <img src="certificates/google-data-analysis.png" alt="Speed Up Data Analysis and Presentation Building" width="240" />
 </p>
 
 #### ⚡ IoT, Coding & Engineering (depa - Coding Thailand 2026)
 * **Microcontroller** — สำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa)[cite: 1]
 * **Engineering Fundamentals 1 (Electronics)** — สำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa)[cite: 2]
 * **Programming with C/C++** — สำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa)[cite: 3]
-* **Idea Canvas** — สำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa)[cite: 13]
 
 <p align="left">
-  <img src="วางลิงก์รูป_depa_Microcontroller" alt="Microcontroller" width="240" />
-  <img src="วางลิงก์รูป_depa_Electronics" alt="Engineering Fundamentals 1 (Electronics)" width="240" />
-  <img src="วางลิงก์รูป_depa_CPP" alt="Programming with C/C++" width="240" />
-  <img src="วางลิงก์รูป_depa_Idea_Canvas" alt="Idea Canvas" width="240" />
+  <img src="certificates/depa-microcontroller.png" alt="Microcontroller" width="240" />
+  <img src="certificates/depa-electronics.png" alt="Engineering Fundamentals 1 (Electronics)" width="240" />
+  <img src="certificates/depa-cpp.png" alt="Programming with C/C++" width="240" />
 </p>
 
 #### 🌐 Network & AI Media
@@ -82,8 +76,8 @@
 * **สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร** — มูลนิธิเพื่อการพัฒนาดิจิทัล, ATSI, Triangle Soft & Microsoft (*25 ก.ค. 2569*)[cite: 9]
 
 <p align="left">
-  <img src="(https://drive.google.com/open?id=18xNkbKGxbNBd19ZFsUixFcY42QSeNF_6&usp=drive_copy)" width="320" />
-  <img src="วางลิงก์รูป_Microsoft_AI_Media" alt="สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร" width="240" />
+  <img src="certificates/link-lcce.jpg" alt="LINK Certified Network Cabling" width="320" />
+  <img src="certificates/microsoft-ai-media.jpg" alt="สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร" width="240" />
 </p>
 
 ---
