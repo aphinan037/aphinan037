@@ -66,7 +66,7 @@
 * **Programming with C/C++** — สำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa)[cite: 3]
 
 <p align="left">
-  <img src="certificates/depa-microcontroller.png" alt="Microcontroller" width="240" />
+  <img src="certificates/1778769460637-2.pdf" alt="Microcontroller" width="240" />
   <img src="certificates/depa-electronics.png" alt="Engineering Fundamentals 1 (Electronics)" width="240" />
   <img src="certificates/depa-cpp.png" alt="Programming with C/C++" width="240" />
 </p>
